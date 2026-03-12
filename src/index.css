@@ -1,0 +1,129 @@
+:root {
+  --primary-bg: #1c1d1f;
+  --secondary-bg: #ffffff;
+  --text-dark: #1c1d1f;
+  --text-light: #ffffff;
+  --text-muted: #6a6f73;
+  --border-color: #d1d7dc;
+  --accent-color: #a435f0;
+  --accent-hover: #8710d8;
+  --button-hover-dark: #E2E2E2;
+  --font-family: 'Inter', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--secondary-bg);
+  color: var(--text-dark);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1.25rem;
+  height: 2.5rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+  border-radius: 4px;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.button-primary {
+  background-color: var(--text-dark);
+  color: var(--text-light);
+  border: 1px solid transparent;
+}
+
+.button-primary:hover {
+  background-color: #000000;
+}
+
+.button-secondary {
+  background-color: transparent;
+  color: var(--text-dark);
+  border: 1px solid var(--text-dark);
+}
+
+.button-secondary:hover {
+  background-color: rgba(28, 29, 31, 0.04);
+}
+
+.button-ghost {
+  color: var(--text-dark);
+}
+
+.button-ghost:hover {
+  color: var(--accent-color);
+}
+
+/* Base Modal Styling */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(28, 29, 31, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  opacity: 0;
+  animation: fadeIn 0.3s forwards;
+}
+
+.modal-content {
+  background-color: var(--secondary-bg);
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 8px;
+  position: relative;
+  transform: translateY(20px);
+  animation: slideUp 0.3s forwards;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: var(--text-muted);
+}
+
+.modal-close:hover {
+  color: var(--text-dark);
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  to { transform: translateY(0); }
+}

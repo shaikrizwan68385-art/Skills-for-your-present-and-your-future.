@@ -1,0 +1,182 @@
+.course-player-container {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 4.5rem); /* viewport minus navbar */
+  background-color: var(--secondary-bg);
+}
+
+.course-player-header {
+  display: flex;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background-color: #1c1d1f;
+  color: #fff;
+}
+
+.back-btn {
+  color: #fff;
+  background: transparent;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-right: 2rem;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+.playing-course-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  flex: 1;
+}
+
+.course-player-layout {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.video-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #f7f9fa;
+  overflow-y: auto;
+}
+
+.video-player-placeholder {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.dummy-video-screen, .dummy-quiz-screen {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.play-icon {
+  font-size: 4rem;
+  color: var(--accent-color);
+  background: rgba(255,255,255,0.1);
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.play-icon:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.quiz-icon {
+  font-size: 4rem;
+}
+
+.video-details {
+  padding: 2rem;
+}
+
+.video-details h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.instructor-note {
+  color: var(--text-muted);
+}
+
+.playlist-sidebar {
+  width: 400px;
+  background-color: #fff;
+  border-left: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+}
+
+.playlist-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.playlist-header h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.playlist-stats {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.playlist-items {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.playlist-item {
+  display: flex;
+  padding: 1rem 1.5rem;
+  gap: 1rem;
+  cursor: pointer;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s;
+}
+
+.playlist-item:hover {
+  background-color: rgba(28, 29, 31, 0.04);
+}
+
+.playlist-item.active {
+  background-color: #e6f2f5; /* Light blue active state */
+  border-left: 4px solid var(--text-dark);
+}
+
+.item-icon {
+  font-size: 1.25rem;
+  margin-top: 0.125rem;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.item-title {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.item-duration {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 1024px) {
+  .course-player-layout {
+    flex-direction: column;
+  }
+  
+  .playlist-sidebar {
+    width: 100%;
+    border-left: none;
+    border-top: 1px solid var(--border-color);
+    flex: none;
+    height: 400px; /* fixed height for sidebar on mobile */
+  }
+}

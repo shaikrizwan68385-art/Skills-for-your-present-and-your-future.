@@ -1,0 +1,78 @@
+.course-card {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+
+.course-card:hover {
+  transform: translateY(-4px);
+}
+
+.course-image-wrapper {
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--border-color);
+  margin-bottom: 0.5rem;
+  overflow: hidden;
+}
+
+.course-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.2s;
+}
+
+.course-card:hover .course-image {
+  transform: scale(1.05);
+}
+
+.course-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.course-title {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--text-dark);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.course-instructor {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.course-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.rating-score {
+  font-weight: 700;
+  color: #b4690e; /* Typical Udemy rating color */
+}
+
+.rating-stars {
+  color: #e59819;
+  letter-spacing: -2px;
+}
+
+.rating-reviews {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+.course-price {
+  font-weight: 700;
+  font-size: 1rem;
+  margin-top: 0.25rem;
+}

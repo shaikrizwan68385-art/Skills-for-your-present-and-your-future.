@@ -1,0 +1,124 @@
+.hero-section {
+  background-color: #1e2022; /* Dark background from image */
+  color: var(--text-light);
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-content {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.hero-text-area {
+  flex: 1;
+  max-width: 600px;
+}
+
+.hero-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #a1a7b3; /* Light muted text */
+  margin-bottom: 1rem;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+  /* Add subtle gradient to text if desired, or keep solid white */
+  background: linear-gradient(to right, #ffffff, #dcdbfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+  font-size: 1.125rem;
+  color: #a1a7b3;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.hero-btn-primary {
+  background-color: #a435f0; /* Udemy-style accent purple */
+  color: #fff;
+  border: 1px solid transparent;
+}
+
+.hero-btn-primary:hover {
+  background-color: #8710d8;
+}
+
+.hero-btn-secondary {
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+.hero-btn-secondary:hover {
+  background-color: rgba(255,255,255,0.1);
+}
+
+.hero-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  min-width: 250px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #a1a7b3;
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+  }
+  
+  .hero-stats {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .stat-item {
+    align-items: flex-start;
+    text-align: left;
+    flex: 1 1 40%;
+  }
+
+  .hero-title {
+    font-size: 2.25rem;
+  }
+}
